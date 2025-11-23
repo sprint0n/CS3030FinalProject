@@ -30,4 +30,5 @@ else
     mkdir "${OUTPUT_DIR}"
 fi
 
-python3 src/automation.py
+
+python3 src/automation.py > output/filenames.txt
