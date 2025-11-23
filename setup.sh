@@ -31,4 +31,4 @@ else
 fi
 
 
-python3 src/automation.py > output/filenames.txt
+python3 src/automation.py > output/output.txt

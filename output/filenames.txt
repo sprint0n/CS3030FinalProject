@@ -1,9 +1,0 @@
- 'GreenSpirit.png:'
-    - /home/spencerzundel/FinalProject/finalproject-sprint0n/TesterFolder/GreenSpirit.png
-    - /home/spencerzundel/FinalProject/finalproject-sprint0n/TesterFolder/internalFolderA/GreenSpirit.png
- 'textFile.txt:'
-    - /home/spencerzundel/FinalProject/finalproject-sprint0n/TesterFolder/textFile.txt
-    - /home/spencerzundel/FinalProject/finalproject-sprint0n/TesterFolder/internalFolderA/textFile.txt
- 'teardropberrytester.png:'
-    - /home/spencerzundel/FinalProject/finalproject-sprint0n/TesterFolder/internalFolderA/teardropberrytester.png
-    - /home/spencerzundel/FinalProject/finalproject-sprint0n/TesterFolder/internalFolderB/teardropberrytester.png
