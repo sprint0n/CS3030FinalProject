@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # setup.sh orchestrates environment creation, dependency installation, and launches the automation script.
 source /home/spencerzundel/miniconda3/etc/profile.d/conda.sh
-echo "Setup script placeholder – add environment creation, dependency install, and automation call here."
+echo "Running script to search directory for duplicate files, list space taken up by duplicate files, and move duplicate files into output/duplicate_files"
 
 ENVIRONEMENT_NAME='3030_final'
 PYTHON_VERSION='3.11'
